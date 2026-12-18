@@ -6,7 +6,7 @@
 
 **跨平台液态玻璃风格媒体聚合播放器 · 纯空壳客户端**
 
-<sub>Android · Android TV · iOS · iPadOS · macOS · Windows</sub>
+<sub>Android · Android TV · AppleTV · iOS · iPadOS · macOS · Windows</sub>
 
 <p>
   <a href="https://github.com/Ryderwe/ReelFlow-Flutter-Releases/releases/latest">
